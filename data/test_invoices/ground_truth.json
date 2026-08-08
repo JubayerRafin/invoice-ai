@@ -1,0 +1,173 @@
+{
+  "sroie_X00016469670.jpg": {
+    "vendor": "OJC MARKETING SDN BHD",
+    "date": "2019-01-15",
+    "subtotal": null,
+    "tax": null,
+    "total": 193.0,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X00016469671.jpg": {
+    "vendor": "OJC MARKETING SDN BHD",
+    "date": "2019-01-02",
+    "subtotal": null,
+    "tax": null,
+    "total": 170.0,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005200931.jpg": {
+    "vendor": "PERNIAGAAN ZHENG HUI",
+    "date": "2018-02-09",
+    "subtotal": null,
+    "tax": null,
+    "total": 436.2,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230605.jpg": {
+    "vendor": "PETRON BKT LANJAN SB",
+    "date": "2018-02-01",
+    "subtotal": null,
+    "tax": null,
+    "total": 4.9,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230616.jpg": {
+    "vendor": "GERBANG ALAF RESTAURANTS SDN BHD",
+    "date": "2018-01-18",
+    "subtotal": null,
+    "tax": null,
+    "total": 38.9,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230621.jpg": {
+    "vendor": "SIN LIANHAP SDN BHD",
+    "date": "2018-02-05",
+    "subtotal": null,
+    "tax": null,
+    "total": 7.3,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230648.jpg": {
+    "vendor": "CROSS CHANNEL NETWORK SDN. BHD.",
+    "date": "2018-01-29",
+    "subtotal": null,
+    "tax": null,
+    "total": 6.35,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230657.jpg": {
+    "vendor": "CROSS CHANNEL NETWORK SDN. BHD.",
+    "date": "2017-12-31",
+    "subtotal": null,
+    "tax": null,
+    "total": 7.95,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005230659.jpg": {
+    "vendor": "SWC ENTERPRISE SDN BHD",
+    "date": "2018-01-08",
+    "subtotal": null,
+    "tax": null,
+    "total": 8.0,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005268275.jpg": {
+    "vendor": "LIGHTROOM GALLERY SDN BHD",
+    "date": "2017-11-20",
+    "subtotal": null,
+    "tax": null,
+    "total": 278.8,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005268408.jpg": {
+    "vendor": "99 SPEED MART S/B",
+    "date": "2017-11-20",
+    "subtotal": null,
+    "tax": null,
+    "total": 169.8,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005288570.jpg": {
+    "vendor": "SECURE PARKING CORPORATION S/B",
+    "date": "2018-03-23",
+    "subtotal": null,
+    "tax": null,
+    "total": 1.0,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005301666.jpg": {
+    "vendor": "LIGHTROOM GALLERY SDN BHD",
+    "date": "2017-11-20",
+    "subtotal": null,
+    "tax": null,
+    "total": 278.8,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005337867.jpg": {
+    "vendor": "OLD TOWN KOPITAM SND BHD",
+    "date": "2018-03-22",
+    "subtotal": null,
+    "tax": null,
+    "total": 30.25,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "sroie_X51005337877.jpg": {
+    "vendor": "UROKO JAPANESE CUISINE SDN BHD",
+    "date": "2018-03-20",
+    "subtotal": null,
+    "tax": null,
+    "total": 53.0,
+    "difficulty": "scan",
+    "source": "SROIE (benchmark use only - do not publish image)"
+  },
+  "photo_pinewood.jpg": {
+    "vendor": "Pinewood Cafe+Kitchen",
+    "date": "2026-07-30",
+    "subtotal": 937.00,
+    "tax": 45.85,
+    "total": 980.00,
+    "difficulty": "photo",
+    "currency": "BDT"
+  },
+  "photo_beefaroo.jpg": {
+    "vendor": "Beef-a-Roo",
+    "date": "2020-02-20",
+    "subtotal": 12.37,
+    "tax": 1.02,
+    "total": 13.39,
+    "difficulty": "photo",
+    "currency": "USD"
+  },
+  "photo_juicesnchills.jpg": {
+    "vendor": "Juices N Chills",
+    "date": "2023-03-29",
+    "subtotal": 120.00,
+    "tax": 0.00,
+    "total": 120.00,
+    "difficulty": "photo",
+    "currency": "INR"
+  },
+  "photo_bfc.jpg": {
+    "vendor": "Best Fried Chicken (BFC)",
+    "date": "2026-07-19",
+    "subtotal": null,
+    "tax": 15.48,
+    "total": 325.00,
+    "difficulty": "hard",
+    "currency": "BDT"
+}
+}
