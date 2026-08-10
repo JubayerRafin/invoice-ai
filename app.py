@@ -230,6 +230,39 @@ def render_saved_invoices() -> None:
                     st.rerun()
 
 
+def render_demo_process() -> None:
+    """Demo variant of the process page: pick a sample, see real extraction."""
+    from app.demo import SAMPLES, demo_pipeline
+    import config
+
+    label = st.selectbox("Choose a sample receipt", list(SAMPLES.keys()))
+    sample_file = SAMPLES[label]
+    img_path = config.TEST_DATA_DIR / sample_file
+
+    col_preview, col_main = st.columns([2, 3], gap="large")
+    with col_preview:
+        st.subheader("Invoice")
+        if img_path.exists():
+            st.image(str(img_path), use_column_width=True)
+        else:
+            st.caption("(sample image not bundled)")
+        run = st.button("🔍 Run OCR & Extract", type="primary",
+                        use_container_width=True)
+
+    if run:
+        st.session_state.pipeline_result = demo_pipeline(sample_file)
+        st.session_state.pipeline_key = f"demo:{sample_file}"
+
+    with col_main:
+        result = st.session_state.get("pipeline_result")
+        if result is None or not st.session_state.get("pipeline_key", "").startswith("demo:"):
+            st.info("Pick a sample and click Run OCR to see extraction.")
+        else:
+            if result.get("demo_note"):
+                st.caption("💡 " + result["demo_note"])
+            render_results(result, sample_file)
+
+
 def main() -> None:
     st.set_page_config(page_title="Invoice AI", page_icon="🧾", layout="wide")
 
@@ -246,6 +279,17 @@ def main() -> None:
         return
 
     st.title("🧾 Invoice AI")
+
+    from app.demo import demo_mode_enabled
+    demo = demo_mode_enabled()
+    if demo:
+        st.info("🎭 **Demo mode** — live OCR needs more memory than this free host "
+                "provides, so OCR is precomputed for the sample receipts below. "
+                "Everything else (review, edit, save, dashboard, export) is fully live. "
+                "Run locally for live OCR on your own uploads — see the GitHub repo.")
+        render_demo_process()
+        return
+
     st.caption("Upload an invoice — review the extraction — save.")
 
     uploaded = st.file_uploader(
