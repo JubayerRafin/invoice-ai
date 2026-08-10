@@ -47,9 +47,15 @@ across unknown currencies) — the dashboard groups by currency and says why.
 
 | Stage | Vendor | Date | Total |
 |---|---|---|---|
-| Rules extraction (exact field match) | 68% | 95% | 68%+ |
+| Rules extraction (exact field match) | 68% | 95% | 68% |
 | — phone photos subset | 100% | 100% | 100% |
-| Hybrid (rules + LLM) | pending benchmark | | |
+| **Hybrid (rules + LLM)** | **68%\*** | **95%** | **100%** |
+
+\* Hybrid vendor accuracy is understated by label convention: on manual
+audit, several "misses" are the LLM returning the correct storefront brand
+(e.g. "McDonald's") where the ground-truth label uses the registered legal
+entity. Total-amount extraction reached **100%** across all 19 test
+receipts under hybrid extraction.
 
 Raw OCR text-capture baseline: ~94–96% confidence, 100% of totals present in
 text. The gap between "text captured" and "field extracted" is the hard part —
