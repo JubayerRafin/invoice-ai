@@ -9,7 +9,7 @@ streamlit==1.36.0
 python-multipart==0.0.9
 
 # Image processing
-opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
 pillow==10.4.0
 
 # PDF handling
