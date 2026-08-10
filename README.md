@@ -4,7 +4,7 @@
 
 > Built as a production-style pipeline with benchmark-driven engineering decisions — every accuracy claim below is measured against a labeled test set, and every design choice (including the counterintuitive ones) has numbers behind it.
 
-<!-- TODO: add demo GIF here: upload -> extract -> review -> save -->
+![Invoice AI demo](docs/demo.gif)
 
 ## The pipeline
 
