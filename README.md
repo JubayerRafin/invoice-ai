@@ -7,7 +7,7 @@
 ![Invoice AI demo](docs/demo.gif)
 
 
-**🔗 [Try the live demo] -- https://invoice-ai-ruwz3i3jqdta9avuvhfnt2.streamlit.app
+**🔗 [Try the quick live demo] -- https://invoice-ai-ruwz3i3jqdta9avuvhfnt2.streamlit.app
 
 *(The hosted demo runs on precomputed OCR to fit its free-tier host. Run locally — see Setup — for live OCR on your own uploads.)*
 
