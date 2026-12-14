@@ -1,7 +1,7 @@
 # Deployment requirements (Streamlit Community Cloud) — NO PaddleOCR.
 # Demo mode precomputes OCR, so the ~500MB paddle stack is omitted,
 # keeping the app inside the free tier's memory limit.
-# For live OCR (local or a larger host) use requirements.txt instead.
+# For live OCR (local or a larger host) use requirements-full.txt instead.
 streamlit==1.36.0
 opencv-python-headless==4.10.0.84
 pillow==10.4.0
