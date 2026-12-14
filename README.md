@@ -1,5 +1,10 @@
 # Invoice AI 🧾
 
+[![tests](https://github.com/JubayerRafin/invoice-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/JubayerRafin/invoice-ai/actions/workflows/tests.yml)
+![Python 3.11](https://img.shields.io/badge/python-3.11-blue)
+![Docker](https://img.shields.io/badge/docker-ready-blue)
+![MIT license](https://img.shields.io/badge/license-MIT-green)
+
 **OCR-powered invoice & receipt data extraction.** Upload an invoice or a whole batch (JPG / PNG / PDF), let the pipeline pull out vendor, date, tax, totals and line items, review anything it's unsure about, then save to a searchable database and export to Excel / CSV / JSON.
 
 > Built as a production-style pipeline with benchmark-driven engineering. Every accuracy number below is measured against a labeled test set, and every design decision — including the counterintuitive ones — has data behind it.
@@ -7,7 +12,7 @@
 ![Invoice AI demo](docs/demo.gif)
 
 
-**🔗 [Try the quick live demo] -- https://invoice-ai-ruwz3i3jqdta9avuvhfnt2.streamlit.app
+**🔗 [Try the live demo](https://invoice-ai-ruwz3i3jqdta9avuvhfnt2.streamlit.app)**
 
 *(The hosted demo runs on precomputed OCR to fit its free-tier host. Run locally — see Setup — for live OCR on your own uploads.)*
 
@@ -54,7 +59,7 @@ Upload (JPG / PNG / PDF) — single or batch
 
 ## Measured accuracy
 
-Labeled test set: SROIE scanned receipts + real phone photos, across four countries.
+Labeled test set: 19 receipts (SROIE scanned receipts + real phone photos) across four countries. It is a small set, so treat these numbers as a first measurement rather than a final benchmark.
 
 | Stage                                | Vendor    | Date    | Total    |
 | ------------------------------------ | --------- | ------- | -------- |
